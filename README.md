@@ -6,6 +6,7 @@ They are made for **Multi-Duo**, a retro game player for dual-screen Android han
 
 | Game | Companion | What it does | Version |
 |---|---|---|---|
+| Alundra (PlayStation) | Alundra Atlas | Every place painted as you explore it, your weapons and items to take in hand with a tap, and everything people have told you. | 1.0.0 |
 | Boku Dracula-kun (NES) | Boku Dracula-kun Companion | The whole stage as a map that fills in while you explore, with everything moving around you. Tap a power to use it, and see each stage password as you reach it. | 1.4.0 |
 | Dark Seed (Saturn) | Dark Seed Notebook | A map of everywhere you have been, what you carry, what can be looked at in a room, and a log of what was said. Tap to walk, look, touch and use things. | 1.0.0 |
 | Dragon Ball: Advanced Adventure (GBA) | Dragon Ball Radar | A live map, and a Dragon Radar that switches on once you find it in the game. | 1.2.1 |
