@@ -7,6 +7,7 @@ They are made for **Multi-Duo**, a retro game player for dual-screen Android han
 | Game | Companion | What it does | Version |
 |---|---|---|---|
 | Boku Dracula-kun (NES) | Boku Dracula-kun Companion | The whole stage as a map that fills in while you explore, with everything moving around you. Tap a power to use it, and see each stage password as you reach it. | 1.4.0 |
+| Dark Seed (Saturn) | Dark Seed Notebook | A map of everywhere you have been, what you carry, what can be looked at in a room, and a log of what was said. Tap to walk, look, touch and use things. | 1.0.0 |
 | Dragon Ball: Advanced Adventure (GBA) | Dragon Ball Radar | A live map, and a Dragon Radar that switches on once you find it in the game. | 1.2.1 |
 | Goodboy Galaxy (GBA) | Goodboy Galaxy Companion | The planet's scenery drawn as you explore, everything you carry, what to do next, and everyone you have met. | 4.0.1 |
 | Gunstar Heroes (Genesis) | Gunstar Heroes Field Kit | The stage around you, boss health and fight times, and every gun mix. Tap to switch shots. | 1.1.0 |
@@ -23,7 +24,7 @@ Each one is made for one exact version of its game, named in the README inside i
 ## Credits
 
 - The companion system and pack format are from **[GBADuo](https://github.com/khumam/gba-duo) by khumam**, which Multi-Duo is built on.
-- The games run on other people's emulators: [Mesen](https://github.com/libretro/Mesen) by Sour (NES), [bsnes](https://github.com/bsnes-emu/bsnes) by byuu / Near and the bsnes team (SNES), [Beetle PCE](https://github.com/libretro/beetle-pce-libretro) by the libretro team, from Mednafen (PC Engine), [ClownMDEmu](https://github.com/Clownacy/clownmdemu-core) by Clownacy (Genesis, Sega CD) and [mGBA](https://github.com/mgba-emu/mgba) by endrift (Game Boy family).
-- Fonts: Anonymous Pro, Anton, Archivo Black, Cardo, Jersey 10, Press Start 2P and Silkscreen, all under the SIL Open Font License. The license is inside each zip that uses one.
+- The games run on other people's emulators: [Mesen](https://github.com/libretro/Mesen) by Sour (NES), [bsnes](https://github.com/bsnes-emu/bsnes) by byuu / Near and the bsnes team (SNES), [Beetle PCE](https://github.com/libretro/beetle-pce-libretro) by the libretro team, from Mednafen (PC Engine), [Beetle Saturn](https://github.com/libretro/beetle-saturn-libretro) by the libretro team, from Mednafen (Saturn), [PCSX ReARMed](https://github.com/libretro/pcsx_rearmed) by notaz and the PCSX teams (PlayStation), [ClownMDEmu](https://github.com/Clownacy/clownmdemu-core) by Clownacy (Genesis, Sega CD) and [mGBA](https://github.com/mgba-emu/mgba) by endrift (Game Boy family).
+- Fonts: Anonymous Pro, Anton, Archivo Black, Cardo, Crimson Text, Jersey 10, Press Start 2P and Silkscreen, all under the SIL Open Font License. The license is inside each zip that uses one.
 
 Fan-made and unofficial. Every game belongs to its makers, who have nothing to do with this. There is no game art or sound in here: the drawings are our own, and any picture of a game is read from your own copy while you play.

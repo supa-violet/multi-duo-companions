@@ -27,6 +27,29 @@
    "canModifyGame": true
   },
   {
+   "id": "dark-seed-notebook",
+   "title": "Dark Seed Notebook",
+   "description": "A map of everywhere you have been, what you carry, what can be looked at in a room, and a log of what was said. Tap to walk, look, touch and use things.",
+   "pages": [
+    "Map",
+    "Items",
+    "Room",
+    "Notes"
+   ],
+   "version": "1.0.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Dark_Seed.zip",
+   "sha256": "f6f5650b83373d22e68716dca48017e6b1a2f3015e13ff61f5674e6181d66eeb",
+   "games": [
+    {
+     "title": "Dark Seed (Saturn)",
+     "gameCode": "T-18501G"
+    }
+   ],
+   "minAppVersion": "0.11.1",
+   "canModifyGame": true
+  },
+  {
    "id": "dragon-ball-advanced-adventure-companion",
    "title": "Dragon Ball Radar",
    "description": "A live map, and a Dragon Radar that switches on once you find it in the game.",
