@@ -4,19 +4,19 @@ Second-screen companions for dual-screen handhelds such as the AYN Thor: live ma
 
 They are made for **Multi-Duo**, a retro game player for dual-screen Android handhelds that runs the game on one screen and its companion on the other. Multi-Duo downloads and updates them from here by itself, so there is nothing to install by hand.
 
-| Game | Companion | Version |
-|---|---|---|
-| Boku Dracula-kun (NES) | Boku Dracula-kun Companion | 1.4.0 |
-| Dragon Ball: Advanced Adventure (GBA) | Dragon Ball Radar | 1.2.1 |
-| Goodboy Galaxy (GBA) | Goodboy Galaxy Companion | 4.0.1 |
-| Gunstar Heroes (Genesis) | Gunstar Heroes Field Kit | 1.1.0 |
-| Kid Dracula (Game Boy) | Kid Dracula Companion | 3.0.0 |
-| Ninja Gaiden Shadow DX (Game Boy Color) | Shadow Scout | 1.5.0 |
-| Ninja Gaiden Trilogy (SNES) | Ninja Gaiden Trilogy Companion | 1.2.1 |
-| Rondo of Blood (PC Engine CD) | Rondo of Blood Grimoire | 1.2.1 |
-| Snatcher (Sega CD) | Snatcher Case File | 1.1.1 |
-| Sonic CD (Sega CD) | Sonic CD Time Machine | 1.1.0 |
-| Sweet Home (NES) | Sweet Home Companion | 1.1.0 |
+| Game | Companion | What it does | Version |
+|---|---|---|---|
+| Boku Dracula-kun (NES) | Boku Dracula-kun Companion | The whole stage as a map that fills in while you explore, with everything moving around you. Tap a power to use it, and see each stage password as you reach it. | 1.4.0 |
+| Dragon Ball: Advanced Adventure (GBA) | Dragon Ball Radar | A live map, and a Dragon Radar that switches on once you find it in the game. | 1.2.1 |
+| Goodboy Galaxy (GBA) | Goodboy Galaxy Companion | The planet's scenery drawn as you explore, everything you carry, what to do next, and everyone you have met. | 4.0.1 |
+| Gunstar Heroes (Genesis) | Gunstar Heroes Field Kit | The stage around you, boss health and fight times, and every gun mix. Tap to switch shots. | 1.1.0 |
+| Kid Dracula (Game Boy) | Kid Dracula Companion | The road through the game, your powers and coins. Tap a power to switch to it. Several color themes. | 3.0.0 |
+| Ninja Gaiden Shadow DX (Game Boy Color) | Shadow Scout | Shows what is around you and what is coming, your best runs, and every move. Tap the Fire Wheel to cast it. | 1.5.0 |
+| Ninja Gaiden Trilogy (SNES) | Ninja Gaiden Trilogy Companion | The stage painted on a ninja scroll that unrolls as you go, and your ninja arts to tap. One companion for all three games. | 1.2.1 |
+| Rondo of Blood (PC Engine CD) | Rondo of Blood Grimoire | A map inked in as you explore, every branching path, a page for each beast you beat, and sub-weapons to tap. | 1.2.1 |
+| Snatcher (Sega CD) | Snatcher Case File | Every choice as a button, a log of what was said, names and words worth typing into JORDAN, and everyone you have met. | 1.1.1 |
+| Sonic CD (Sega CD) | Sonic CD Time Machine | The whole level in the time you are in. Tap Past or Future to light its sign, and track your good futures, stones and special stages. | 1.1.0 |
+| Sweet Home (NES) | Sweet Home Companion | The room from above with everybody in it, a file on each of the five, and where every item you have seen is. | 1.1.0 |
 
 Each one is made for one exact version of its game, named in the README inside its zip. **No games are included.** Bring your own.
 

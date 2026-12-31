@@ -4,7 +4,12 @@
   {
    "id": "boku-dracula-kun-companion",
    "title": "Boku Dracula-kun Companion",
-   "description": "Second screen for Boku Dracula-kun (NES).",
+   "description": "The whole stage as a map that fills in while you explore, with everything moving around you. Tap a power to use it, and see each stage password as you reach it.",
+   "pages": [
+    "Map",
+    "Power",
+    "Codes"
+   ],
    "version": "1.4.0",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Boku_Dracula-kun_NES.zip",
@@ -12,7 +17,10 @@
    "games": [
     {
      "title": "Boku Dracula-kun (NES)",
-     "gameCode": "NES-????"
+     "gameCode": "NES-????",
+     "crc32": [
+      "CD8F5AF3"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -21,7 +29,12 @@
   {
    "id": "dragon-ball-advanced-adventure-companion",
    "title": "Dragon Ball Radar",
-   "description": "Second screen for Dragon Ball: Advanced Adventure (GBA).",
+   "description": "A live map, and a Dragon Radar that switches on once you find it in the game.",
+   "pages": [
+    "Map",
+    "Items",
+    "Goku"
+   ],
    "version": "1.2.1",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Dragon_Ball_Radar.zip",
@@ -29,7 +42,10 @@
    "games": [
     {
      "title": "Dragon Ball: Advanced Adventure (GBA)",
-     "gameCode": "BDVE"
+     "gameCode": "BDVE",
+     "crc32": [
+      "7D7306DF"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -38,7 +54,15 @@
   {
    "id": "goodboy-galaxy-companion",
    "title": "Goodboy Galaxy Companion",
-   "description": "Second screen for Goodboy Galaxy (GBA).",
+   "description": "The planet's scenery drawn as you explore, everything you carry, what to do next, and everyone you have met.",
+   "pages": [
+    "Map",
+    "Items",
+    "Tasks",
+    "Friends",
+    "Games",
+    "Records"
+   ],
    "version": "4.0.1",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Goodboy_Galaxy.zip",
@@ -46,7 +70,10 @@
    "games": [
     {
      "title": "Goodboy Galaxy (GBA)",
-     "gameCode": "2GBP"
+     "gameCode": "2GBP",
+     "crc32": [
+      "EC2C7F1D"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -55,7 +82,13 @@
   {
    "id": "gunstar-heroes-field-kit",
    "title": "Gunstar Heroes Field Kit",
-   "description": "Second screen for Gunstar Heroes (Genesis).",
+   "description": "The stage around you, boss health and fight times, and every gun mix. Tap to switch shots.",
+   "pages": [
+    "Map",
+    "Guns",
+    "Moves",
+    "Fights"
+   ],
    "version": "1.1.0",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Gunstar_Heroes.zip",
@@ -63,7 +96,10 @@
    "games": [
     {
      "title": "Gunstar Heroes (Genesis)",
-     "gameCode": "GEN-????"
+     "gameCode": "GEN-????",
+     "crc32": [
+      "B813CF0D"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -72,7 +108,12 @@
   {
    "id": "kid-dracula-companion",
    "title": "Kid Dracula Companion",
-   "description": "Second screen for Kid Dracula (Game Boy).",
+   "description": "The road through the game, your powers and coins. Tap a power to switch to it. Several color themes.",
+   "pages": [
+    "Map",
+    "Power",
+    "Codes"
+   ],
    "version": "3.0.0",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Kid_Dracula_Game_Boy.zip",
@@ -80,7 +121,10 @@
    "games": [
     {
      "title": "Kid Dracula (Game Boy)",
-     "gameCode": "DMG-????"
+     "gameCode": "DMG-????",
+     "crc32": [
+      "F27294B7"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -89,7 +133,12 @@
   {
    "id": "ninja-gaiden-shadow-dx-companion",
    "title": "Shadow Scout",
-   "description": "Second screen for Ninja Gaiden Shadow DX (Game Boy Color).",
+   "description": "Shows what is around you and what is coming, your best runs, and every move. Tap the Fire Wheel to cast it.",
+   "pages": [
+    "Scout",
+    "Record",
+    "Ninja"
+   ],
    "version": "1.5.0",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Ninja_Gaiden_Shadow.zip",
@@ -97,11 +146,17 @@
    "games": [
     {
      "title": "Ninja Gaiden Shadow DX (Game Boy Color)",
-     "gameCode": "CGB-????"
+     "gameCode": "CGB-????",
+     "crc32": [
+      "920421F3"
+     ]
     },
     {
      "title": "Ninja Gaiden Shadow DX (Game Boy Color)",
-     "gameCode": "DMG-????"
+     "gameCode": "DMG-????",
+     "crc32": [
+      "920421F3"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -110,7 +165,12 @@
   {
    "id": "ninja-gaiden-trilogy-companion",
    "title": "Ninja Gaiden Trilogy Companion",
-   "description": "Second screen for Ninja Gaiden Trilogy (SNES).",
+   "description": "The stage painted on a ninja scroll that unrolls as you go, and your ninja arts to tap. One companion for all three games.",
+   "pages": [
+    "Scroll",
+    "Arts",
+    "Record"
+   ],
    "version": "1.2.1",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Ninja_Gaiden_Trilogy.zip",
@@ -118,7 +178,11 @@
    "games": [
     {
      "title": "Ninja Gaiden Trilogy (SNES)",
-     "gameCode": "SNS-????"
+     "gameCode": "SNS-????",
+     "crc32": [
+      "066FE797",
+      "96E7539B"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -127,7 +191,12 @@
   {
    "id": "rondo-of-blood-grimoire",
    "title": "Rondo of Blood Grimoire",
-   "description": "Second screen for Rondo of Blood (PC Engine CD).",
+   "description": "A map inked in as you explore, every branching path, a page for each beast you beat, and sub-weapons to tap.",
+   "pages": [
+    "Map",
+    "Ways",
+    "Beasts"
+   ],
    "version": "1.2.1",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Rondo_of_Blood.zip",
@@ -135,7 +204,10 @@
    "games": [
     {
      "title": "Rondo of Blood (PC Engine CD)",
-     "gameCode": "PCE-????"
+     "gameCode": "PCE-????",
+     "crc32": [
+      "E8A82994"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -144,7 +216,13 @@
   {
    "id": "snatcher-case-file",
    "title": "Snatcher Case File",
-   "description": "Second screen for Snatcher (Sega CD).",
+   "description": "Every choice as a button, a log of what was said, names and words worth typing into JORDAN, and everyone you have met.",
+   "pages": [
+    "Talk",
+    "Log",
+    "Words",
+    "People"
+   ],
    "version": "1.1.1",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Snatcher.zip",
@@ -152,7 +230,10 @@
    "games": [
     {
      "title": "Snatcher (Sega CD)",
-     "gameCode": "SCD-????"
+     "gameCode": "SCD-????",
+     "crc32": [
+      "DBACEE7B"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -161,7 +242,12 @@
   {
    "id": "sonic-cd-time-machine",
    "title": "Sonic CD Time Machine",
-   "description": "Second screen for Sonic CD (Sega CD).",
+   "description": "The whole level in the time you are in. Tap Past or Future to light its sign, and track your good futures, stones and special stages.",
+   "pages": [
+    "Map",
+    "Futures",
+    "Stones"
+   ],
    "version": "1.1.0",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Sonic_CD.zip",
@@ -169,7 +255,10 @@
    "games": [
     {
      "title": "Sonic CD (Sega CD)",
-     "gameCode": "SCD-????"
+     "gameCode": "SCD-????",
+     "crc32": [
+      "E3CC7387"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
@@ -178,7 +267,12 @@
   {
    "id": "sweet-home-companion",
    "title": "Sweet Home Companion",
-   "description": "Second screen for Sweet Home (NES).",
+   "description": "The room from above with everybody in it, a file on each of the five, and where every item you have seen is.",
+   "pages": [
+    "Map",
+    "Crew",
+    "Items"
+   ],
    "version": "1.1.0",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Sweet_Home.zip",
@@ -186,7 +280,10 @@
    "games": [
     {
      "title": "Sweet Home (NES)",
-     "gameCode": "NES-????"
+     "gameCode": "NES-????",
+     "crc32": [
+      "0BD7D357"
+     ]
     }
    ],
    "minAppVersion": "0.9.0",
