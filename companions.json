@@ -1,0 +1,196 @@
+{
+ "formatVersion": 1,
+ "companions": [
+  {
+   "id": "boku-dracula-kun-companion",
+   "title": "Boku Dracula-kun Companion",
+   "description": "Second screen for Boku Dracula-kun (NES).",
+   "version": "1.4.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Boku_Dracula-kun_NES.zip",
+   "sha256": "70abaf0d4f641358e13dd669d041fbba3cc9b03efba1b7053f8aa0af635ec0a3",
+   "games": [
+    {
+     "title": "Boku Dracula-kun (NES)",
+     "gameCode": "NES-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "dragon-ball-advanced-adventure-companion",
+   "title": "Dragon Ball Radar",
+   "description": "Second screen for Dragon Ball: Advanced Adventure (GBA).",
+   "version": "1.2.1",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Dragon_Ball_Radar.zip",
+   "sha256": "d5b41dfbf90ce8da3fddd7b4eb8dbe3ee6a258fbb0eae6d99276281907295762",
+   "games": [
+    {
+     "title": "Dragon Ball: Advanced Adventure (GBA)",
+     "gameCode": "BDVE"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": false
+  },
+  {
+   "id": "goodboy-galaxy-companion",
+   "title": "Goodboy Galaxy Companion",
+   "description": "Second screen for Goodboy Galaxy (GBA).",
+   "version": "4.0.1",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Goodboy_Galaxy.zip",
+   "sha256": "7b2bfde82bb47164fd1ed77f2152b84f972991fcc65af59e5fef48057f508a65",
+   "games": [
+    {
+     "title": "Goodboy Galaxy (GBA)",
+     "gameCode": "2GBP"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": false
+  },
+  {
+   "id": "gunstar-heroes-field-kit",
+   "title": "Gunstar Heroes Field Kit",
+   "description": "Second screen for Gunstar Heroes (Genesis).",
+   "version": "1.1.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Gunstar_Heroes.zip",
+   "sha256": "eb939d8e852eaf8fedfe336dd2f6c28f102f1fe41ecec212638845e51c6f21cc",
+   "games": [
+    {
+     "title": "Gunstar Heroes (Genesis)",
+     "gameCode": "GEN-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "kid-dracula-companion",
+   "title": "Kid Dracula Companion",
+   "description": "Second screen for Kid Dracula (Game Boy).",
+   "version": "3.0.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Kid_Dracula_Game_Boy.zip",
+   "sha256": "cde0aed68b10ad5ba306c756dcf29d12c740b8456385e7f48416f4d6b5d76d86",
+   "games": [
+    {
+     "title": "Kid Dracula (Game Boy)",
+     "gameCode": "DMG-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "ninja-gaiden-shadow-dx-companion",
+   "title": "Shadow Scout",
+   "description": "Second screen for Ninja Gaiden Shadow DX (Game Boy Color).",
+   "version": "1.5.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Ninja_Gaiden_Shadow.zip",
+   "sha256": "848b39318c34edd1dd7e9baae0e9d09c3e3e2194fda042893d4b833e1dc8f379",
+   "games": [
+    {
+     "title": "Ninja Gaiden Shadow DX (Game Boy Color)",
+     "gameCode": "CGB-????"
+    },
+    {
+     "title": "Ninja Gaiden Shadow DX (Game Boy Color)",
+     "gameCode": "DMG-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "ninja-gaiden-trilogy-companion",
+   "title": "Ninja Gaiden Trilogy Companion",
+   "description": "Second screen for Ninja Gaiden Trilogy (SNES).",
+   "version": "1.2.1",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Ninja_Gaiden_Trilogy.zip",
+   "sha256": "a5a95e039e4a425406ff4ef165605916b72a951c3e68eb68f17751f249b470bd",
+   "games": [
+    {
+     "title": "Ninja Gaiden Trilogy (SNES)",
+     "gameCode": "SNS-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "rondo-of-blood-grimoire",
+   "title": "Rondo of Blood Grimoire",
+   "description": "Second screen for Rondo of Blood (PC Engine CD).",
+   "version": "1.2.1",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Rondo_of_Blood.zip",
+   "sha256": "f73501e40090f32d0e69c76c7fb5e3b58a5b5e4ef699d534c0d08c32d202ecdb",
+   "games": [
+    {
+     "title": "Rondo of Blood (PC Engine CD)",
+     "gameCode": "PCE-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "snatcher-case-file",
+   "title": "Snatcher Case File",
+   "description": "Second screen for Snatcher (Sega CD).",
+   "version": "1.1.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Snatcher.zip",
+   "sha256": "5ab5b91321e95e1e4791e129bf2466d01fb472837ca2c755032d66bec1db797d",
+   "games": [
+    {
+     "title": "Snatcher (Sega CD)",
+     "gameCode": "SCD-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "sonic-cd-time-machine",
+   "title": "Sonic CD Time Machine",
+   "description": "Second screen for Sonic CD (Sega CD).",
+   "version": "1.1.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Sonic_CD.zip",
+   "sha256": "bb9a3e3f7ac61c998a5e0c0e8df61ae8a9607bedee11ec988842baecc53d15fc",
+   "games": [
+    {
+     "title": "Sonic CD (Sega CD)",
+     "gameCode": "SCD-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  },
+  {
+   "id": "sweet-home-companion",
+   "title": "Sweet Home Companion",
+   "description": "Second screen for Sweet Home (NES).",
+   "version": "1.1.0",
+   "author": "Fan-made",
+   "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Sweet_Home.zip",
+   "sha256": "40f8a4a9b98c30909414c282e0c56e17198f020125c6f808cf4c7e4227c42bf8",
+   "games": [
+    {
+     "title": "Sweet Home (NES)",
+     "gameCode": "NES-????"
+    }
+   ],
+   "minAppVersion": "0.9.0",
+   "canModifyGame": true
+  }
+ ]
+}
