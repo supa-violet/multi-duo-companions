@@ -14,7 +14,7 @@ They are made for **Multi-Duo**, a retro game player for dual-screen Android han
 | Ninja Gaiden Shadow DX (Game Boy Color) | Shadow Scout | 1.5.0 |
 | Ninja Gaiden Trilogy (SNES) | Ninja Gaiden Trilogy Companion | 1.2.1 |
 | Rondo of Blood (PC Engine CD) | Rondo of Blood Grimoire | 1.2.1 |
-| Snatcher (Sega CD) | Snatcher Case File | 1.1.0 |
+| Snatcher (Sega CD) | Snatcher Case File | 1.1.1 |
 | Sonic CD (Sega CD) | Sonic CD Time Machine | 1.1.0 |
 | Sweet Home (NES) | Sweet Home Companion | 1.1.0 |
 

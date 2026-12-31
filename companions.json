@@ -145,10 +145,10 @@
    "id": "snatcher-case-file",
    "title": "Snatcher Case File",
    "description": "Second screen for Snatcher (Sega CD).",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "author": "Fan-made",
    "download": "https://raw.githubusercontent.com/supa-violet/multi-duo-companions/main/companions/Snatcher.zip",
-   "sha256": "5ab5b91321e95e1e4791e129bf2466d01fb472837ca2c755032d66bec1db797d",
+   "sha256": "3895c5ff82147c49964153686f2dfd4067063070ae004b7e7fcf436eb4c738e1",
    "games": [
     {
      "title": "Snatcher (Sega CD)",
